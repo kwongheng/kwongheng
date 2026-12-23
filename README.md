@@ -13,11 +13,11 @@ Here are some of my featured repositories that you may find useful:
   * **Tech Stack:** Microsoft Fabric, Delta Tables, Spark Notebooks, Data Pipelines, Power BI, Azure DevOps.
 
 * **[NHL Spark & Airflow ETL](https://github.com/kwongheng/nhl_spark_airflow)**
-  * **Overview:** Orchestrated ETL pipeline processing Kaggle NHL data.
+  * **Overview:** I overhaul the pipeline for my final project out of MS Fabric into Airflow.
   * **Tech Stack:** Python, Apache Spark, Apache Airflow, Delta Tables.
 
 * **[NHL Databricks Pipeline](https://github.com/kwongheng/nhl_databricks)**
-  * **Overview:** Cloud ETL workflow built and deployed on Databricks using Kaggle NHL data.
+  * **Overview:** I overhaul the pipeline for my final project out of MS Fabric into a Databricks pipeline.
   * **Tech Stack:** Databricks, Spark Notebooks, Workflows/Pipelines, Databricks Asset Bundles (DAB).
 
 * **[Python ETL Template](https://github.com/kwongheng/etl_template)**
