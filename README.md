@@ -4,11 +4,11 @@ Here are some of my featured repositories that you may find useful:
 
 ### 🛠️ Data Engineering
 
-* **[Coffee Production ETL Pipeline](https://github.com/kwongheng/coffee_production)**
+* **[Coffee Production ETL Pipeline - JDE course interim project](https://github.com/kwongheng/coffee_production)**
   * **Overview:** End-to-end ETL pipeline using a Kaggle coffee production dataset.
   * **Tech Stack:** Python, Pandas, NumPy, SQLAlchemy, PostgreSQL (Neon), Jupyter Notebooks, Matplotlib, Seaborn.
 
-* **[Microsoft Fabric NHL Lakehouse](https://kwongheng.github.io/JDE10_final_project/)**
+* **[Microsoft Fabric NHL Lakehouse - JDE course Final Project](https://kwongheng.github.io/JDE10_final_project/)**
   * **Overview:** Lakehouse data engineering and analytics project built on Kaggle NHL data.
   * **Tech Stack:** Microsoft Fabric, Delta Tables, Spark Notebooks, Data Pipelines, Power BI, Azure DevOps.
 
@@ -27,7 +27,7 @@ Here are some of my featured repositories that you may find useful:
 
 ### 💻 Full-Stack Development
 
-* **[Library Management System](https://github.com/kwongheng/fullstack_capstone_lms)**
+* **[Library Management System - Full-Stack Development course capstone project](https://github.com/kwongheng/fullstack_capstone_lms)**
   * **Overview:** Full-stack MVC web application for managing library operations.
   * **Tech Stack:** Java, Spring Boot, Hibernate, JPA, Lombok, JUnit, MySQL, React.js, CSS.
 
