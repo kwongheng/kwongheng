@@ -4,20 +4,22 @@ Here are some of my featured repositories that you may find useful:
 
 ### 🛠️ Data Engineering
 
-* **[Coffee Production ETL Pipeline - JDE course interim project](https://github.com/kwongheng/coffee_production)**
+* **[Coffee Production ETL Pipeline](https://github.com/kwongheng/coffee_production)**
+  * **Project:** Interim project for Junior Data Engineering course (Jul-Nov 2026)
   * **Overview:** End-to-end ETL pipeline using a Kaggle coffee production dataset.
   * **Tech Stack:** Python, Pandas, NumPy, SQLAlchemy, PostgreSQL (Neon), Jupyter Notebooks, Matplotlib, Seaborn.
 
-* **[Microsoft Fabric NHL Lakehouse - JDE course Final Project](https://kwongheng.github.io/JDE10_final_project/)**
+* **[Microsoft Fabric NHL Lakehouse](https://kwongheng.github.io/JDE10_final_project/)**
+  * **Project:** Final project for Junior Data Engineering course (Jul-Nov 2026)
   * **Overview:** Lakehouse data engineering and analytics project built on Kaggle NHL data.
   * **Tech Stack:** Microsoft Fabric, Delta Tables, Spark Notebooks, Data Pipelines, Power BI, Azure DevOps.
 
 * **[NHL Spark & Airflow ETL](https://github.com/kwongheng/nhl_spark_airflow)**
-  * **Overview:** I overhaul the pipeline for my final project out of MS Fabric into Airflow.
+  * **Overview:** An overhaul of the final project with the same pipeline but orchestrated in Airflow.
   * **Tech Stack:** Python, Apache Spark, Apache Airflow, Delta Tables.
 
 * **[NHL Databricks Pipeline](https://github.com/kwongheng/nhl_databricks)**
-  * **Overview:** I overhaul the pipeline for my final project out of MS Fabric into a Databricks pipeline.
+  * **Overview:** An overhaul of the final project with the same pipeline but orchestrated in Databricks.
   * **Tech Stack:** Databricks, Spark Notebooks, Workflows/Pipelines, Databricks Asset Bundles (DAB).
 
 * **[Python ETL Template](https://github.com/kwongheng/etl_template)**
@@ -27,7 +29,8 @@ Here are some of my featured repositories that you may find useful:
 
 ### 💻 Full-Stack Development
 
-* **[Library Management System - Full-Stack Development course capstone project](https://github.com/kwongheng/fullstack_capstone_lms)**
+* **[Library Management System](https://github.com/kwongheng/fullstack_capstone_lms)**
+  * **Project:** Capstone project for Full-Stack Development course (Oct 2025 - Feb 2026)
   * **Overview:** Full-stack MVC web application for managing library operations.
   * **Tech Stack:** Java, Spring Boot, Hibernate, JPA, Lombok, JUnit, MySQL, React.js, CSS.
 
