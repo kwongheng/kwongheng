@@ -8,7 +8,7 @@ Here are some of my featured repositories that you may find useful:
   * **Overview:** End-to-end ETL pipeline using a Kaggle coffee production dataset.
   * **Tech Stack:** Python, Pandas, NumPy, SQLAlchemy, PostgreSQL (Neon), Jupyter Notebooks, Matplotlib, Seaborn.
 
-* **[Microsoft Fabric NHL Lakehouse](https://github.com/kwongheng/JDE10_final_project/blob/main/docs/index.md)**
+* **[Microsoft Fabric NHL Lakehouse](https://github.com/kwongheng/JDE10_final_project)**
   * **Overview:** Lakehouse data engineering and analytics project built on Kaggle NHL data.
   * **Tech Stack:** Microsoft Fabric, Delta Tables, Spark Notebooks, Data Pipelines, Power BI, Azure DevOps.
 
