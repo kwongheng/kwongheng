@@ -48,6 +48,9 @@ Here are some of my featured repositories that you may find useful:
 
 ### 📦 Other Projects
 
+* **[PourLedger](https://github.com/kwongheng/pourledger)**
+  * **Overview:** An android app that I build using Claude that helps record your filter brew and tasting experience. 
+
 * **[AWS Prometheus & Grafana Terraform](https://github.com/kwongheng/aws_promgraf_tf)**
   * **Overview:** Infrastructure-as-Code (IaC) Terraform template to rapidly deploy a Prometheus and Grafana monitoring stack on AWS.
 
